@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mirna\\Documents\\ITCA-FEPADE-MEGATEC\\Desarrollo de Aplicaciones de Desarrollo\\Ejemplos\\Semana07\\Crud_Dao_WinFormsCShap\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18D08E26-C7CF-4B0C-808E-9CEC9204E6BE}|Crud_Dao_WinFormsCShap\\Crud_Dao_WinFormsCShap.csproj|c:\\users\\mirna\\documents\\itca-fepade-megatec\\desarrollo de aplicaciones de desarrollo\\ejemplos\\semana07\\crud_dao_winformscshap\\crud_dao_winformscshap\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{18D08E26-C7CF-4B0C-808E-9CEC9204E6BE}|Crud_Dao_WinFormsCShap\\Crud_Dao_WinFormsCShap.csproj|solutionrelative:crud_dao_winformscshap\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\mirna\\Documents\\ITCA-FEPADE-MEGATEC\\Desarrollo de Aplicaciones de Desarrollo\\Ejemplos\\Semana07\\Crud_Dao_WinFormsCShap\\Crud_Dao_WinFormsCShap\\Form1.cs",
+              "RelativeDocumentMoniker": "Crud_Dao_WinFormsCShap\\Form1.cs",
+              "ToolTip": "C:\\Users\\mirna\\Documents\\ITCA-FEPADE-MEGATEC\\Desarrollo de Aplicaciones de Desarrollo\\Ejemplos\\Semana07\\Crud_Dao_WinFormsCShap\\Crud_Dao_WinFormsCShap\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Crud_Dao_WinFormsCShap\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:41:00.212Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
